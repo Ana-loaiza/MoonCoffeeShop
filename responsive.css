@@ -1,0 +1,131 @@
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 992px){
+
+    .header{
+        padding:20px 30px;
+        flex-wrap:wrap;
+        gap:20px;
+    }
+
+    .navbar ul{
+        gap:20px;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content{
+        max-width:100%;
+    }
+
+    .hero-content h1{
+        font-size:3rem; /* antes 48px */
+    }
+
+    .hero-image img{
+        width:100%;
+        max-width:500px;
+        height:auto;
+    }
+
+    .promo-home{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .promo-image img{
+        width:100%;
+        max-width:450px;
+        height:auto;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px){
+
+    .header{
+        flex-direction:column;
+    }
+
+    .Loogo img{
+        height:4rem; /* corregido (tenías .logo mal escrito) */
+    }
+
+    .navbar ul{
+        flex-direction:column;
+        text-align:center;
+        gap:15px;
+    }
+
+    .hero{
+        padding:3rem 1.25rem;
+    }
+
+    .hero-content h1{
+        font-size:2.4rem;
+    }
+
+    .hero-content p{
+        font-size:1rem;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+        width:100%;
+    }
+
+    .section-title h2{
+        font-size:2rem;
+    }
+
+    .promo-text h2{
+        font-size:2.2rem;
+    }
+
+    .promo-text h3{
+        font-size:1.8rem;
+    }
+
+    .page-title h1{
+        font-size:2.4rem;
+    }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px){
+
+    .hero-content h1{
+        font-size:2rem;
+    }
+
+    .section-title h2{
+        font-size:1.8rem;
+    }
+
+    .about-preview h2{
+        font-size:1.8rem;
+    }
+
+    .page-title h1{
+        font-size:2rem;
+    }
+
+    .card{
+        width:100%;
+    }
+}

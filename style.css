@@ -1,0 +1,489 @@
+/* =========================
+   RESET GENERAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================
+   VARIABLES
+========================= */
+
+:root{
+
+    --color-fondo:#F8F3EE;
+    --color-principal:#1B120D;
+    --color-secundario:#C89B4F;
+    --color-blanco:#FFFFFF;
+    --color-gris:#6D6D6D;
+
+    --sombra:0 4px 12px rgba(0,0,0,0.15);
+
+}
+
+/* =========================
+   BASE TIPOGRÁFICA (AJUSTE SUAVE)
+========================= */
+
+html {
+    font-size: 17px; /* 🔥 un poco más grande sin romper diseño */
+}
+
+body{
+
+    background:var(--color-fondo);
+    color:var(--color-principal);
+    line-height:1.6;
+    font-size:1rem;
+
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+
+    background:var(--color-principal);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 60px;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+}
+
+.Loogo img{
+
+    height: 100px;
+    width: auto;
+
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar ul{
+
+    list-style:none;
+    display:flex;
+    gap:35px;
+
+}
+
+.navbar a{
+
+    text-decoration:none;
+    color:white;
+    font-size:17px;
+    transition:0.3s;
+
+}
+
+.navbar a:hover{
+    color:var(--color-secundario);
+}
+
+.active{
+
+    color:var(--color-secundario) !important;
+    border-bottom:2px solid var(--color-secundario);
+    padding-bottom:6px;
+
+}
+
+/* =========================
+   BOTÓN HEADER
+========================= */
+
+.btn-header{
+
+    text-decoration:none;
+    border:2px solid var(--color-secundario);
+    color:var(--color-secundario);
+    padding:12px 25px;
+    border-radius:30px;
+    transition:0.3s;
+
+}
+
+.btn-header:hover{
+    background:var(--color-secundario);
+    color:white;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:60px;
+
+    padding:90px 8%;
+
+}
+
+.hero-content{
+
+    max-width:550px;
+
+}
+
+.subtitle{
+
+    color:var(--color-secundario);
+    font-weight:bold;
+    letter-spacing:2px;
+
+}
+
+.hero-content h1{
+
+    font-size:60px;
+    margin:15px 0;
+
+}
+
+.hero-content p{
+
+    color:var(--color-gris);
+    font-size:18px;
+    margin-bottom:30px;
+
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.hero-buttons{
+
+    display:flex;
+    gap:15px;
+
+}
+
+.btn-primary{
+
+    text-decoration:none;
+    background:var(--color-principal);
+    color:white;
+    padding:14px 30px;
+    border-radius:10px;
+    transition:0.3s;
+
+}
+
+.btn-primary:hover{
+    background:var(--color-secundario);
+}
+
+.btn-secondary{
+
+    text-decoration:none;
+    border:2px solid var(--color-principal);
+    color:var(--color-principal);
+    padding:14px 30px;
+    border-radius:10px;
+    transition:0.3s;
+
+}
+
+.btn-secondary:hover{
+    background:var(--color-principal);
+    color:white;
+}
+
+/* =========================
+   HERO IMAGE
+========================= */
+
+.hero-image img{
+
+    width:500px;
+    height:550px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:var(--sombra);
+
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+.section-title{
+
+    text-align:center;
+    margin-bottom:50px;
+
+}
+
+.section-title h2{
+
+    font-size:42px;
+
+}
+
+.section-title p{
+
+    color:var(--color-gris);
+
+}
+
+/* =========================
+   DESTACADOS
+========================= */
+
+.destacados{
+
+    padding:80px 8%;
+
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.cards{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    width:320px;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:var(--sombra);
+
+    transition:0.3s;
+
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+
+    width:100%;
+    height:250px;
+    object-fit:cover;
+
+}
+
+.card h3{
+
+    padding:15px;
+    text-align:center;
+
+}
+
+.card p{
+
+    padding:0 15px 20px;
+    text-align:center;
+    color:var(--color-gris);
+
+}
+
+/* =========================
+   PROMO HOME
+========================= */
+
+.promo-home{
+
+    padding:80px 8%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:60px;
+
+}
+
+.promo-text{
+
+    max-width:450px;
+
+}
+
+.promo-text span{
+
+    color:var(--color-secundario);
+    font-weight:bold;
+
+}
+
+.promo-text h2{
+
+    font-size:50px;
+    margin:10px 0;
+
+}
+
+.promo-text h3{
+
+    color:var(--color-secundario);
+    font-size:36px;
+    margin:20px 0;
+
+}
+
+.promo-image img{
+
+    width:450px;
+    height:450px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:var(--sombra);
+
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-preview{
+
+    text-align:center;
+    padding:80px 12%;
+
+}
+
+.about-preview h2{
+
+    font-size:42px;
+    margin-bottom:20px;
+
+}
+
+.about-preview p{
+
+    color:var(--color-gris);
+    margin-bottom:30px;
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+    background:var(--color-principal);
+    color:white;
+    margin-top:80px;
+
+}
+
+.footer-content{
+
+    text-align:center;
+    padding:50px 20px;
+
+}
+
+.footer-content h3{
+
+    color:var(--color-secundario);
+    margin-bottom:15px;
+
+}
+
+.copyright{
+
+    text-align:center;
+    border-top:1px solid rgba(255,255,255,0.15);
+    padding:15px;
+    font-size:14px;
+
+}
+
+/* =========================
+   FORMULARIOS
+========================= */
+
+form{
+
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+input,
+textarea{
+
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+
+}
+
+textarea{
+    min-height:150px;
+}
+
+button{
+
+    background:var(--color-principal);
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+
+}
+
+button:hover{
+    background:var(--color-secundario);
+}
+
+/* =========================
+   PÁGINAS INTERNAS
+========================= */
+
+.page-title{
+
+    text-align:center;
+    padding:70px 20px;
+
+}
+
+.page-title h1{
+    font-size:55px;
+}
+
+.page-title p{
+    color:var(--color-gris);
+}
